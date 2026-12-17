@@ -9,6 +9,13 @@ Machine Learning Engineer at [Wyze](https://www.wyze.com), working on computer v
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yirufang/)
 [![Email](https://img.shields.io/badge/Email-yirufang2001%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:yirufang2001@gmail.com)
 
+### ✍️ Latest posts
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+➡️ More on my blog: [yirufang2001.github.io](https://yirufang2001.github.io/blog/)
+
 ### Activity
 
 <sub>Combined from my personal (<a href="https://github.com/yirufang2001">@yirufang2001</a>) and work (<a href="https://github.com/yirufang-wyze">@yirufang-wyze</a>) accounts. Updated daily.</sub>
