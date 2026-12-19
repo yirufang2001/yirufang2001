@@ -1,16 +1,8 @@
 <h1>Hi, I'm Yiru Fang 👋</h1>
 
-**Machine Learning Engineer @ [Wyze](https://www.wyze.com)** — I turn foundation models into products that run on real-world smart-home camera video.
+**Machine Learning Engineer @ [Wyze](https://www.wyze.com)** — building multimodal AI with foundation models, from data to production.
 
 `Vision-Language Models` · `Multimodal RAG` · `LLM Agents` · `Model Distillation`
-
-### ⚡ What I build
-
-- **Fine-grained recognition** — distilled a DINOv3 teacher into a lightweight ResNet for bird species ID, shipped in production
-- **Multimodal retrieval & RAG** — VLM-powered search and question answering over camera video
-- **LLM / VLM evaluation** — benchmarks and scoring harnesses that decide which model ships
-- **Agentic systems** — multi-agent pipelines with self-updating memory for camera events
-- **ML data & infra** — labeling, dataset curation and observability for training at scale
 
 ### 🛠️ Toolbox
 
