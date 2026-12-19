@@ -2,7 +2,7 @@
 
 **Machine Learning Engineer @ [Wyze](https://www.wyze.com)** — I turn foundation models into products that run on real-world smart-home camera video.
 
-`Computer Vision` · `Vision-Language Models` · `Multimodal RAG` · `LLM Agents` · `Model Distillation`
+`Vision-Language Models` · `Multimodal RAG` · `LLM Agents` · `Model Distillation`
 
 ### ⚡ What I build
 
