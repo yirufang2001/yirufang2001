@@ -23,8 +23,7 @@
 ### ✍️ Latest posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Hello, world](https://yirufang2001.github.io/blog/2026/hello-world/) <sub>· 2026-12-17</sub>
-<!-- BLOG-POST-LIST:END -->
+- [Hello, world](https://yirufang2001.github.io/blog/2026/hello-world/) <sub>· 2026-12-17</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ More on my blog: [yirufang2001.github.io](https://yirufang2001.github.io/blog/)
 
