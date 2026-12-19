@@ -30,9 +30,7 @@
 
 ### Activity
 
-<sub>Combined from my personal (<a href="https://github.com/yirufang2001">@yirufang2001</a>) and work (<a href="https://github.com/yirufang-wyze">@yirufang-wyze</a>) accounts. Updated daily.</sub>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
-  <img alt="Combined GitHub contributions of yirufang2001 and yirufang-wyze" src="assets/contributions-light.svg">
+  <img alt="GitHub contributions" src="assets/contributions-light.svg">
 </picture>

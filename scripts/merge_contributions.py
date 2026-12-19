@@ -116,14 +116,12 @@ def render(per_user: dict[str, dict[str, int]], start: dt.date, end: dt.date, th
 
     totals = {u: sum(c.get(d.isoformat(), 0) for d in days) for u, c in per_user.items()}
     grand = sum(totals.values())
-    breakdown = " · ".join(f"{u} {n:,}" for u, n in totals.items())
 
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">',
         f'<text x="{LEFT}" y="14" font-size="13" font-weight="600" fill="{t["strong"]}">'
         f'{grand:,} contributions in the last year</text>',
-        f'<text x="{width - 8}" y="14" font-size="11" text-anchor="end" fill="{t["text"]}">{breakdown}</text>',
     ]
 
     # Month labels at the first column whose week contains the 1st..7th of a month.
@@ -139,10 +137,9 @@ def render(per_user: dict[str, dict[str, int]], start: dt.date, end: dt.date, th
     for i, d in enumerate(days):
         key = d.isoformat()
         week, row = divmod(i, 7)  # start is a Sunday, so row 0 = Sunday
-        parts = ", ".join(f"{u} {c.get(key, 0)}" for u, c in per_user.items())
         out.append(
             f'<rect x="{LEFT + week * STEP}" y="{TOP + row * STEP}" width="{CELL}" height="{CELL}" rx="2" '
-            f'fill="{t["levels"][level(merged[key], cuts)]}"><title>{key}: {merged[key]} ({parts})</title></rect>'
+            f'fill="{t["levels"][level(merged[key], cuts)]}"><title>{key}: {merged[key]} contributions</title></rect>'
         )
 
     # Legend
